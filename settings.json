@@ -1,0 +1,38 @@
+{
+  "autosave": "on_focus_change",
+  "remove_trailing_whitespace_on_save": true,
+  "ensure_final_newline_on_save": true,
+  "current_line_highlight": "gutter",
+  "show_whitespaces": "all",
+  "cursor_blink": true,
+  "vim_mode": false,
+  "format_on_save": "on",
+  "code_actions_on_format": {
+    "source.organiseImports": true
+  },
+  "search": {
+    "regex": true
+  },
+  "soft_wrap": "editor_width",
+  "languages": {
+    "JSON": {
+      "soft_wrap": "editor_width"
+    },
+    "YAML": {
+      "soft_wrap": "editor_width"
+    },
+    "Dockerfile": {
+      "soft_wrap": "editor_width"
+    }
+  },
+  "ui_font_size": 20,
+  "buffer_font_size": 16,
+  "tab_size": 2,
+  "hard_tabs": false,
+  "theme": {
+    "mode": "system",
+    "light": "Base16 Google Light",
+    "dark": "GitHub Copilot Theme - Dark"
+  },
+  "icon_theme": "Monospace Icon Theme - Dark"
+}
