@@ -1,4 +1,11 @@
 {
+  "ui_font_family": ".ZedMono",
+  "buffer_font_family": ".ZedMono",
+  "terminal": {
+    "font_weight": 400.0,
+    "font_family": ".ZedMono"
+  },
+  "disable_ai": false,
   "autosave": "on_focus_change",
   "remove_trailing_whitespace_on_save": true,
   "ensure_final_newline_on_save": true,
@@ -30,9 +37,9 @@
   "tab_size": 2,
   "hard_tabs": false,
   "theme": {
-    "mode": "system",
-    "light": "Base16 Google Light",
-    "dark": "GitHub Copilot Theme - Dark"
+    "mode": "dark",
+    "light": "Base16 ShadeSmear Dark",
+    "dark": "Base16 Tomorrow Night"
   },
   "icon_theme": "Monospace Icon Theme - Dark"
 }
